@@ -1,0 +1,50 @@
+.parallax-header {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  color: white;
+}
+
+.header-bg {
+  background-image: url("https://images.unsplash.com/photo-1674128337742-1af9c22b7892");
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  width: 100%;
+  height: 120%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.header-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  top: 40%;
+}
+
+.header-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.header-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.top-nav {
+  background: rgba(0, 0, 0, 0.5);
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 3;
+}

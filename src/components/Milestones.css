@@ -1,0 +1,69 @@
+.milestones-section {
+  min-height: 100%;
+  background: #fff;
+  color: var(--text-color, #000);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 4rem 2rem;
+  border-radius: 50px;
+  margin-top: 20px;
+}
+
+.milestones-title {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  letter-spacing: 2px;
+  color: var(--text-color, #000);
+}
+
+.milestones-tree {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.milestone {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 4rem;
+}
+
+.milestone-dot {
+  width: 24px;
+  height: 24px;
+  background: #000;
+  border: 4px solid #000;
+  border-radius: 50%;
+  margin-right: 2rem;
+  margin-top: 0.5rem;
+  z-index: 2;
+}
+
+.milestone-content {
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.1);
+  flex: 1;
+}
+
+.milestone-year {
+  font-weight: bold;
+  color: #000;
+  font-size: 1.2rem;
+}
+
+.milestone-line {
+  position: absolute;
+  left: 12px;
+  top: 32px;
+  width: 4px;
+  height: calc(100% - 32px);
+  background: linear-gradient(to bottom, #000 0%, #000 100%);
+  z-index: 1;
+  border-radius: 2px;
+}
